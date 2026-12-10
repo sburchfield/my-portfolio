@@ -4,10 +4,10 @@ import { useForm } from "react-hook-form";
 import axios from 'axios';
 
 import SnakeGame from './SnakeGame';
-import SnakeHighScores from './SnakeHighScores.js';
+import SnakeHighScores from './SnakeHighScores.jsx';
 
 import './Snake.css';
-import DirectionPad from '../DirectionalPad/DirectionalPad.js';
+import DirectionPad from '../DirectionalPad/DirectionalPad.jsx';
 
 const Snake = () => {
 
